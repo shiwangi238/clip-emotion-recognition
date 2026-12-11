@@ -1,0 +1,21 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "n_test": 7178,
+  "n_probe_train": 6436,
+  "majority_class": {
+    "accuracy": 0.2471,
+    "macro_f1": 0.0566
+  },
+  "zero_shot_single_prompt": {
+    "accuracy": 0.4094,
+    "macro_f1": 0.37
+  },
+  "zero_shot_prompt_ensemble": {
+    "accuracy": 0.5237,
+    "macro_f1": 0.4351
+  },
+  "linear_probe": {
+    "accuracy": 0.6141,
+    "macro_f1": 0.5456
+  }
+}
